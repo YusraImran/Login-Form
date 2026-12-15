@@ -44,7 +44,7 @@ background-color:white;
     color: white;
 }
 .loginform input[type=submit]:hover{
-    background-color: #fff;
+    background-color:#be9fbf;
     cursor: pointer;
 }
 #footer p{
